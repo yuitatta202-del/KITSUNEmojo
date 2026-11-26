@@ -77,7 +77,7 @@ class UpdateMangaPayload {
 }
 
 class DeleteResult {
-  success: boolean;
+  success: boolean = false;
   message?: string;
   requestId?: string;
 }
@@ -96,13 +96,13 @@ class MangaFilterOptions {
 }
 
 class MangaListResponse {
-  data: MangaWithRelations[];
-  total: number;
-  page: number;
-  limit: number;
-  totalPages: number;
-  hasNext: boolean;
-  hasPrevious: boolean;
+  data: MangaWithRelations[] = [];
+  total: number = 0;
+  page: number = 1;
+  limit: number = 20;
+  totalPages: number = 0;
+  hasNext: boolean = false;
+  hasPrevious: boolean = false;
 }
 
 class MangaStatsResponse {
